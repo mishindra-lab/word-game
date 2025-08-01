@@ -1,0 +1,101 @@
+.logo{
+    width:80px;
+    height:80px;
+    margin-left:50px;
+    text-decoration: none;
+}
+.menu{
+    margin-top:20px;
+    margin-left:60px;
+    
+}
+.menu a{
+    padding-right:20px;
+    font-size:20px;
+    text-decoration: none;
+    transition: 0.3s;
+    gap:25px;
+    color:navy;
+}
+.menu a:hover{
+    color:palegoldenrod;
+}
+.col{
+    background-color: palegoldenrod;
+}
+.row{
+    background-color:white;
+}
+.box img{
+    width:100%;
+    height:400px;
+    object-fit:cover;
+}
+.box h1{
+    position:absolute;
+    text-align: center;
+    bottom:-10px;
+    color:white;
+    padding-top:150px;
+    width:100%;
+    height:400px;
+    background-color:rgba(4, 11, 71, 0.5);
+    text-transform: uppercase;
+}
+
+.box{
+    position:relative;
+    overflow:hidden;
+}
+.usa{
+    background-color: white;
+    border:none;
+    border-radius: 5px;
+    height:850px;
+    padding-left:20px;
+}
+.box2{
+    background-image: url("https://i.pinimg.com/736x/02/1d/a4/021da499193fdc71f9815fa24ba97f61.jpg");
+    border:none;
+    border-radius: 5px;
+    background-size: 100% 850px;
+    height: 850px;
+
+}
+.others{
+    background-color: white;
+    border:none;
+    border-radius: 5px;
+    height:600px;
+    padding-left:20px;
+}
+.box3{
+    height:600px;
+    border:none;
+    border-radius: 5px;
+    background-image: url("https://i.pinimg.com/736x/0f/41/48/0f41481afda9b19fb8b9ba68bcb38b07.jpg");
+    background-size: 100% 600px;
+}
+.specific{
+    background-color: white;
+    border:none;
+    border-radius: 5px;
+    height:900px;
+    padding-left:20px;
+}
+.box1{
+    border:none;
+    border-radius: 5px;
+    height:900px;
+    background-image:url("https://i.pinimg.com/736x/7b/d1/dd/7bd1dd8219e3a12afa53f61c1ac84f97.jpg");
+    background-size: 100% 900px;
+}
+a:hover{
+    color:darkred;
+}
+.title{
+    text-transform: uppercase;
+    color:navy;
+    font-size: 50px;
+    margin-top:10px;
+}
